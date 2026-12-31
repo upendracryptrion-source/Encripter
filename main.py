@@ -22,8 +22,8 @@ import telebot
 # ==========================================
 # 2. CORE CONFIGURATION
 # ==========================================
-BOT_TOKEN = "8668723126:AAEs5JXmkfqDkyroREksE3kKq1HshOenqQE"  # Replace with your actual Telegram token
-ADMIN_ID = 7957888827        # Replace with your numeric Telegram ID
+BOT_TOKEN = " enter token"  # Replace with your actual Telegram token
+ADMIN_ID =xxxxx       # your numeric Telegram ID
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
